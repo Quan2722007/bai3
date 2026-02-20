@@ -530,7 +530,7 @@ ul.listMenu.listMenu2.active2 {
 .section5 .boxMenu .closed {
     display: none;
 }
-.boxTools {
+.boxTools1 {
     display: none;
 }
 @media only screen and (max-width: 1000px) {
@@ -719,7 +719,7 @@ ul.listMenu.listMenu2.active2 {
     .USD i {
         font-size: 10px;
     }
-    .boxTools {
+    .boxTools1 {
         display: flex;
         width: 100%;
         justify-content: space-between;
@@ -731,7 +731,7 @@ ul.listMenu.listMenu2.active2 {
     .wrapTools.wrapToolsColumn1 .logo {
         display: none;
     }
-    .wrapTools.wrapToolsColumn1 .boxTools .logo {
+    .wrapTools.wrapToolsColumn1 .boxTools1 .logo {
         display: block;
         width: 115px;
         height: 30px;
